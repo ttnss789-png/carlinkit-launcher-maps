@@ -1,0 +1,32 @@
+Carlinkit Luxury Launcher V6 map packages — 2026-11-21
+
+Copyright OpenStreetMap contributors. https://www.openstreetmap.org/copyright
+Protomaps basemap v4.15.2. https://docs.protomaps.com/basemaps/downloads
+Natural Earth public-domain geographic data. https://www.naturalearthdata.com/about/terms-of-use/
+
+These archives are unmodified geographic/zoom extracts of the Protomaps basemap,
+distributed by its publisher as an ODbL Produced Work. Keep attribution visible.
+The underlying OpenStreetMap database is available under ODbL 1.0:
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Source build: https://build.protomaps.com/20261121.pmtiles
+Source uploaded: 2026-11-21T08:56:25.233Z
+Underlying OSM replication timestamp: 2026-11-21T04:00:00Z
+The metadata's 2026-03-28 planetiler:buildtime describes the tile generator,
+not the date of the map data.
+
+Riyadh: bbox 46.2,24.2,47.2,25.2; native Z0-15; 22,146,166 bytes.
+Saudi: bbox 34,16,56,33; native Z0-15; 1,096,162,867 bytes.
+Bounds include surrounding territories, especially at low zoom. These are not
+political boundary definitions. Both contain the same native detail in Riyadh.
+Beyond Z15 the renderer overzooms vectors; it does not create new source detail.
+
+No official road-speed-limit database, live traffic, routing, terrain elevation,
+or complete accuracy/POI coverage guarantee is included.
+
+SHA256:
+c2c0c3935f1bf1898032fce5fc12d9f9ba552561a61d86778d5e93563acbc036  riyadh-high-20261121.pmtiles
+403a6fa4f81eed6848ed54472a202f1d9eb083ce2b5c4481fedd80c523d560d2  saudi-high-20261121.pmtiles
+
+The source daily-build URL is NOT the application's permanent download CDN.
+Do not publish these prepared files until the account owner authorizes the upload.
